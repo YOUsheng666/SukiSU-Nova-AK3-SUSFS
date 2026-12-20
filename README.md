@@ -1,4 +1,4 @@
-# SukiSU-Nova 35175 + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
+# SukiSU-Nova 35196 + KPM + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
 
 适用于 vivo iQOO Neo8（型号 V2301A，代号 PD2301，SM8475）OriginOS 6 / Android 16，系统版本 `PD2301_A_16.3.17.0.W10.V000L1`。
 
@@ -7,7 +7,8 @@
 | 项目 | 版本 |
 | --- | --- |
 | 内核 | Linux 5.10.246-gki-g8c3d0d7851ff |
-| 管理器 | SukiSU-Nova 35175（v3.0.0-r1） |
+| 内核驱动 | SukiSU-Nova 35196（v3.0.0） |
+| KPM | 已启用（CONFIG_KPM=y） |
 | SUSFS | v2.4.0，内置内核 |
 
 ## 目录结构
@@ -24,6 +25,7 @@
 - 管理器内核代码来自 SukiSU-Nova 提交 `5a3ec41`，放在 `manager-kernel/`。
 - SUSFS 源码位于 `susfs/kernel_patches/`，对应 `simonpunk/susfs4ksu` 的 `gki-android12-5.10` 分支。
 - `config/pd2301_16.3.17.0.config` 是实际编译使用的完整内核配置。
+- 已启用 KPM（CONFIG_KPM=y）与 SUSFS 内联钩子（CONFIG_KSU_SUSFS_INLINE_HOOK=y）。
 - 开启的 SUSFS 功能：SUS_PATH、SUS_MOUNT、SUS_KSTAT、SUS_MAP、SPOOF_UNAME、SPOOF_CMDLINE_OR_BOOTCONFIG、OPEN_REDIRECT、HIDE_KSU_SUSFS_SYMBOLS。
 
 ## 构建提示

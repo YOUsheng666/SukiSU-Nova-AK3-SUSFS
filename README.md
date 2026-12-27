@@ -1,4 +1,4 @@
-# SukiSU-Nova 35203 (v3.0.1) + KPM + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
+# SukiSU-Nova 35207 (v3.0.1) + KPM + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
 
 适用于 vivo iQOO Neo8（型号 V2301A，代号 PD2301，SM8475）OriginOS 6 / Android 16，系统版本 `PD2301_A_16.3.17.0.W10.V000L1`。
 
@@ -7,7 +7,7 @@
 | 项目 | 版本 |
 | --- | --- |
 | 内核 | Linux 5.10.246-gki-g8c3d0d7851ff |
-| 内核驱动 | SukiSU-Nova 35203（v3.0.1） |
+| 内核驱动 | SukiSU-Nova 35207（v3.0.1 builtin c776d8ab） |
 | KPM | 已启用（CONFIG_KPM=y） |
 | SUSFS | v2.4.0，内置内核 |
 
